@@ -1,55 +1,54 @@
 Welcome to the **Awesome Test Vault**.  
-Whether you're here to learn, contribute, or simply explore, we're excited to have you!
+Whether you're here to learn, contribute, or explore, we're glad you stopped by.
 
-## 📝 What You'll Find Here
+## 📝 What You'll Find
 
-- 🗂 A structured, modular knowledge system built in Obsidian
-- 🧩 Reusable templates and workflows
-- 🔄 Transparent issue tracking and development process
-- 🤝 An open invitation to contribute ideas, feedback, and improvements
+- 🗂 A modular knowledge system designed for use with Obsidian
+- 🧩 Templates and workflows for content management
+- 🔄 Transparent issue tracking and development
+- 🤝 Opportunities to suggest improvements or contribute
 
 ## 🛠 How to Use the Vault
 
-1. **Explore the Vault Structure** 🔗  
-   Familiarize yourself with how content, templates, and backend scripts are organized. See [Vault Structure](Vault-Structure.md).
+1. **Browse the Vault Structure** 🔗  
+   See how content, templates, and scripts are organized: [Vault Structure](Vault-Structure.md).
 
-2. **Review Open Issues & the Roadmap** 🔗  
-   Check what’s in progress or proposed by visiting the [Issue Types & Workflow](Issue-Types-&-Workflow.md) and [Roadmap](Roadmap.md).
+2. **Review Open Issues & Roadmap** 🔗  
+   Check ongoing work and upcoming ideas: [Issue Types & Workflow](Issue-Types-&-Workflow.md) and [Roadmap](Roadmap.md).
 
-3. **Try Out Templates** 🔗  
-   Use or adapt the content templates and modules documented in [Templates & Modules](Templates-&-Modules.md).
+3. **Explore Available Templates** 🔗  
+   Use or adapt templates listed in [Templates & Modules](Templates-&-Modules.md).
 
-4. **Contribute or Provide Feedback** 🔗  
-   Ready to collaborate? Follow the steps below!
+4. **Contribute or Share Feedback** 🔗  
+   Ready to get involved? See below for how to contribute.
 
 ## 🤝 How to Contribute
 
-We welcome all kinds of contributions:
-- 📄 Suggesting ideas or feature requests
-- 🐛 Reporting bugs
-- 🛠 Submitting improvements or new content
-- 💡 Sharing experiments or testing results
+Contributions of all kinds are welcome:
+- Suggesting ideas or new features
+- Reporting bugs
+- Proposing improvements or new content
+- Testing workflows and sharing results
 
 ### Contribution Process
 
 1. **Create an Issue**  
-   Use the [custom issue templates](Issue-Types-&-Workflow.md) to propose changes or report problems.
+   Leave an [issue](Issue-Types-&-Workflow.md) to describe suggestions or problems.
 
-2. **Discuss & Plan**  
-   Collaborate with maintainers and contributors in the issue thread.
+2. **Join the Discussion**  
+   Collaborate with maintainers and other contributors.
 
 3. **Fork & Branch**  
-   Fork the repository and create a feature branch for your contribution.
+   Fork the repository and create a branch for your changes.
 
 4. **Submit a Pull Request**  
-   Use the [Pull Request Guide](Pull-Request-Guide.md) for checklist and process.
+   See the [Pull Request Guide](Pull-Request-Guide.md) for details.
 
-## 🧭 Important Links
+## 🧭 Quick Links
 
 | 🔗 Resource | Description |
 |-------------|-------------|
 | [Issue Tracker](../../issues) | View or create issues |
 | [Pull Requests](../../pulls) | Open or review PRs |
-| [Roadmap](Roadmap.md) | See upcoming plans |
+| [Roadmap](Roadmap.md) | Upcoming plans |
 | [Contribution Guidelines](./CONTRIBUTING.md) | How to contribute |
-| [License](./LICENSE.md) | MIT License details |
