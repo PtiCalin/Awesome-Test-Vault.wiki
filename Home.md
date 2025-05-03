@@ -9,17 +9,20 @@ This Vault serves as:
 - An experimentation space for Obsidian templates, workflows, and content design
 - A testbed for refining GitHub-driven workflows and issue management
 
-## 🚀 Quick Links
+## 🧭 Wiki Index
 
-- [Getting Started](Getting-Started)
-- [Issue Types & Workflow](Issue-Types-&-Workflow)
-- [Vault Structure](Vault-Structure)
-- [Pull Request Guide](Pull-Request-Guide)
-- [Templates & Modules](Templates-&-Modules)
-- [Roadmap](Roadmap)
+| Section | Description |
+|------------|----------------|
+| 🚀 [Getting Started](Getting-Started.md) | How to use the Vault and contribute |
+| 🗂 [Issue Types & Workflow](Issue-Types-&-Workflow.md) | Understanding issue types and workflow |
+| 🏗 [Vault Structure](Vault-Structure.md) | Overview of the folder/content structure |
+| 🔄 [Pull Request Guide](Pull-Request-Guide.md) | PR process and checklist |
+| 🧩 [Templates & Modules](Templates-&-Modules.md) | Content templates and reusable modules |
+| 🛣 [Roadmap](Roadmap.md) | Goals and upcoming features |
+| 📝 [Wiki Changelog](CHANGELOG-WIKI.md) | Version history of the wiki |
 
-## 👥 Contributing
+## 🤝 Community
 
-Contributions are welcome!  
-Please review the [Getting Started](Getting-Started) page for guidelines.
+Contributions are warmly welcomed.  
+See [Getting Started](Getting-Started.md) for how to get involved!
 
